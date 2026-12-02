@@ -21,6 +21,8 @@ FITUR UTAMA:
 2. Logika Permainan di Python:
    - Generator Soal Matematika Dinamis (Penjumlahan, Pengurangan, Perkalian,
      Pembagian, Pecahan, Luas & Keliling Bangun Datar, Volume Bangun Ruang, Soal Cerita).
+   - Bank Soal Penjas Orkes Lengkap (60 Soal Sepak Bola, Voli, Basket, Bulu Tangkis,
+     Atletik, Kebugaran, Kesehatan, dan Peraturan Resmi).
    - Bank Soal Kronologi Sejarah Indonesia Lengkap (50 Soal dari era Kerajaan
      Nusantara, Kolonialisme, Pergerakan Nasional, Proklamasi, hingga Reformasi).
    - Manajemen State Pemain, Giliran, Posisi Pion, Kotak Tangga & Ular, serta Deteksi Kemenangan.
@@ -102,6 +104,70 @@ SEJ_DATA = [
     {"l": 3, "q": "Urutan perumusan dasar negara dan pengesahan konstitusi pada tahun 1945 yang benar adalah ...", "o": ["Lahirnya Pancasila (1 Juni) → Piagam Jakarta (22 Juni) → Pengesahan UUD 1945 (18 Agustus)", "Piagam Jakarta (22 Juni) → Lahirnya Pancasila (1 Juni) → Pengesahan UUD 1945 (18 Agustus)", "Pengesahan UUD 1945 (18 Agustus) → Lahirnya Pancasila (1 Juni) → Piagam Jakarta (22 Juni)", "Lahirnya Pancasila (1 Juni) → Pengesahan UUD 1945 (18 Agustus) → Piagam Jakarta (22 Juni)"], "e": "Soekarno berpidato tentang Pancasila pada 1 Juni 1945, Panitia Sembilan merumuskan Piagam Jakarta 22 Juni 1945, dan PPKI mengesahkan UUD 1945 pada 18 Agustus 1945."},
     {"l": 3, "q": "Setelah Presiden Soeharto mundur pada 21 Mei 1998, pembaruan sistem ketatanegaraan dilakukan pada 1999–2002 melalui ...", "o": ["Amandemen UUD 1945 (empat kali)", "Dekret Presiden 5 Juli 1959", "Konferensi Meja Bundar 1949", "Pembentukan RIS 1950"], "e": "MPR melakukan amandemen UUD 1945 sebanyak empat kali (1999, 2000, 2001, dan 2002) sebagai tonggak demokrasi Reformasi."},
     {"l": 3, "q": "Urutan kerajaan bercorak Buddha-Hindu di Jawa Tengah dan Jawa Timur dari yang paling awal adalah ...", "o": ["Mataram Kuno (Borobudur/Prambanan) → Singasari → Majapahit", "Singasari → Mataram Kuno → Majapahit", "Majapahit → Singasari → Mataram Kuno", "Mataram Kuno → Majapahit → Singasari"], "e": "Mataram Kuno berkembang pada abad ke-8–10 (membangun Borobudur dan Prambanan), jauh sebelum Singasari (abad ke-13) dan Majapahit (abad ke-13–15)."}
+]
+
+# Bank Soal Penjas Orkes Lengkap (60 Soal Curated dengan Tingkat Kesulitan 1, 2, 3)
+PJ_DATA = [
+    {"l": 1, "q": "Berapa jumlah pemain inti satu tim sepak bola di lapangan?", "o": ["11", "9", "10", "12"], "e": "Satu tim sepak bola bermain dengan 11 pemain, termasuk penjaga gawang."},
+    {"l": 1, "q": "Siapa yang boleh menyentuh bola dengan tangan di kotak penalti sendiri?", "o": ["Penjaga gawang", "Penyerang", "Bek", "Gelandang"], "e": "Hanya penjaga gawang yang boleh memegang bola dengan tangan di area penalti."},
+    {"l": 2, "q": "Berapa lama pertandingan sepak bola resmi?", "o": ["2 × 45 menit", "2 × 30 menit", "4 × 15 menit", "2 × 40 menit"], "e": "Pertandingan terdiri dari dua babak, masing-masing 45 menit."},
+    {"l": 2, "q": "Pelanggaran bek di dalam kotak penalti dihukum dengan ...", "o": ["Tendangan penalti", "Tendangan gawang", "Lemparan ke dalam", "Tendangan sudut"], "e": "Pelanggaran di kotak penalti menghasilkan tendangan penalti bagi lawan."},
+    {"l": 1, "q": "Berapa pemain satu tim bola voli di lapangan?", "o": ["6", "5", "7", "9"], "e": "Satu tim voli bermain dengan 6 pemain."},
+    {"l": 2, "q": "Mengumpan bola dengan ujung jari di atas dahi disebut ...", "o": ["Passing atas", "Passing bawah", "Servis", "Blok"], "e": "Passing atas memakai ujung jari kedua tangan di depan dahi."},
+    {"l": 2, "q": "Berapa kali maksimal sebuah tim boleh menyentuh bola sebelum melewati net?", "o": ["3 kali", "2 kali", "4 kali", "5 kali"], "e": "Tim voli maksimal 3 kali sentuhan sebelum bola dikirim ke lawan."},
+    {"l": 3, "q": "Satu set bola voli biasa dimenangkan dengan mencapai angka ...", "o": ["25", "15", "21", "30"], "e": "Set voli dimenangkan dengan 25 poin dan selisih minimal 2 poin."},
+    {"l": 1, "q": "Berapa pemain satu tim basket di lapangan?", "o": ["5", "4", "6", "7"], "e": "Satu tim basket bermain dengan 5 pemain."},
+    {"l": 1, "q": "Membawa bola sambil memantulkannya ke lantai disebut ...", "o": ["Dribel", "Passing", "Smash", "Servis"], "e": "Dribel adalah teknik memantulkan bola saat bergerak."},
+    {"l": 2, "q": "Tembakan dari luar garis tiga angka bernilai ...", "o": ["3 poin", "1 poin", "2 poin", "4 poin"], "e": "Tembakan dari luar garis tiga angka menghasilkan 3 poin."},
+    {"l": 3, "q": "Berjalan membawa bola tanpa mendribel disebut pelanggaran ...", "o": ["Travelling", "Double dribble", "Charging", "Out"], "e": "Travelling terjadi saat pemain melangkah terlalu banyak sambil memegang bola."},
+    {"l": 1, "q": "Bola yang dipukul dalam bulu tangkis disebut ...", "o": ["Kok (shuttlecock)", "Bola karet", "Bola kasti", "Puck"], "e": "Bulu tangkis memakai kok atau shuttlecock."},
+    {"l": 1, "q": "Pukulan pertama untuk memulai reli bulu tangkis adalah ...", "o": ["Servis", "Smash", "Lob", "Netting"], "e": "Reli dimulai dari servis."},
+    {"l": 2, "q": "Pukulan keras menukik ke bawah dalam bulu tangkis disebut ...", "o": ["Smash", "Lob", "Servis", "Netting"], "e": "Smash adalah pukulan keras dari atas yang menukik ke lapangan lawan."},
+    {"l": 3, "q": "Satu gim bulu tangkis dimenangkan dengan mencapai angka ...", "o": ["21", "11", "15", "25"], "e": "Gim bulu tangkis dimenangkan dengan 21 poin dan selisih minimal 2 poin."},
+    {"l": 1, "q": "Lari cepat jarak pendek seperti 100 meter disebut ...", "o": ["Lari sprint", "Maraton", "Estafet", "Lari gawang"], "e": "Lari 100 meter adalah nomor lari jarak pendek atau sprint."},
+    {"l": 2, "q": "Berapa pelari dalam satu regu lari estafet biasa?", "o": ["4", "2", "3", "5"], "e": "Estafet biasa dilakukan oleh 4 pelari yang saling mengoper tongkat."},
+    {"l": 2, "q": "Tumpuan kaki pada lompat jauh dilakukan di ...", "o": ["Papan tumpu", "Palang", "Lingkaran", "Peti"], "e": "Pelompat menolak pada papan tumpu sebelum mendarat di bak pasir."},
+    {"l": 3, "q": "Nomor atletik yang melempar bola logam berat adalah ...", "o": ["Tolak peluru", "Lempar lembing", "Lempar cakram", "Lompat tinggi"], "e": "Tolak peluru menggunakan bola logam berat yang didorong dari bahu."},
+    {"l": 1, "q": "Sebelum berolahraga sebaiknya kita melakukan ...", "o": ["Pemanasan", "Tidur", "Makan banyak", "Langsung bertanding"], "e": "Pemanasan menyiapkan otot dan mencegah cedera."},
+    {"l": 2, "q": "Lari jarak jauh terutama melatih kebugaran ...", "o": ["Daya tahan jantung dan paru", "Kelentukan", "Keseimbangan", "Ketepatan"], "e": "Lari jarak jauh meningkatkan daya tahan jantung dan paru-paru."},
+    {"l": 3, "q": "Menyentuh ujung kaki dengan tangan saat berdiri melatih ...", "o": ["Kelentukan", "Kekuatan", "Kecepatan", "Daya ledak"], "e": "Gerakan itu meregangkan otot sehingga melatih kelentukan."},
+    {"l": 1, "q": "Mengapa kita perlu minum air putih setelah berolahraga?", "o": ["Mengganti cairan yang hilang lewat keringat", "Agar cepat mengantuk", "Agar otot mengecil", "Agar tidak perlu makan"], "e": "Saat berkeringat tubuh kehilangan cairan yang harus diganti."},
+    {"l": 2, "q": "Berapa jam tidur yang dianjurkan untuk anak usia sekolah?", "o": ["9–11 jam", "3–4 jam", "5–6 jam", "14–16 jam"], "e": "Anak usia sekolah butuh sekitar 9–11 jam tidur agar tubuh pulih."},
+    {"l": 3, "q": "Zat gizi sumber tenaga utama adalah ...", "o": ["Karbohidrat", "Vitamin", "Mineral", "Air"], "e": "Karbohidrat, seperti nasi dan roti, adalah sumber tenaga utama."},
+    {"l": 1, "q": "Kartu kuning dalam sepak bola berarti ...", "o": ["Peringatan", "Pemain dikeluarkan", "Gol sah", "Pergantian pemain"], "e": "Kartu kuning adalah peringatan untuk pemain."},
+    {"l": 2, "q": "Pemain yang diberi kartu merah harus ...", "o": ["Keluar dari lapangan", "Mengulang tendangan", "Mengambil penalti", "Melanjutkan bermain"], "e": "Kartu merah berarti pemain dikeluarkan dan tidak boleh diganti."},
+    {"l": 1, "q": "Bermain jujur dan menghormati lawan disebut ...", "o": ["Sportivitas (fair play)", "Curang", "Egois", "Provokasi"], "e": "Sportivitas berarti jujur, adil, dan menghargai lawan."},
+    {"l": 3, "q": "Satu pertandingan basket resmi terdiri dari berapa kuarter?", "o": ["4", "2", "3", "5"], "e": "Basket dimainkan dalam 4 kuarter."},
+    {"l": 1, "q": "Alat yang digunakan untuk memukul bola dalam permainan kasti adalah ...", "o": ["Tongkat pemukul", "Raket", "Bet tenis meja", "Stik hoki"], "e": "Permainan kasti menggunakan tongkat pemukul kayu."},
+    {"l": 1, "q": "Gerakan memutar lengan sebelum melempar bola membantu melatih ...", "o": ["Kelenturan bahu", "Kekuatan kaki", "Keseimbangan kepala", "Daya tahan napas"], "e": "Memutar lengan melemaskan sendi dan otot bahu."},
+    {"l": 1, "q": "Olahraga renang dilakukan di ...", "o": ["Kolam renang", "Lapangan rumput", "Lintasan lari", "Matras"], "e": "Renang dilakukan di air atau kolam renang."},
+    {"l": 1, "q": "Sikap awal sebelum melakukan lari sprint adalah ...", "o": ["Start jongkok", "Start berdiri", "Start melayang", "Duduk bersila"], "e": "Lari jarak pendek menggunakan start jongkok."},
+    {"l": 1, "q": "Bagian kaki yang paling sering digunakan untuk menendang bola jarak dekat adalah ...", "o": ["Kaki bagian dalam", "Tumit", "Ujung jari kaki", "Lutut"], "e": "Kaki bagian dalam memberikan akurasi tendangan yang baik."},
+    {"l": 1, "q": "Pukulan tinggi ke arah belakang lapangan lawan dalam bulu tangkis disebut ...", "o": ["Lob", "Smash", "Dropshot", "Netting"], "e": "Pukulan lob melambungkan kok tinggi ke area belakang lawan."},
+    {"l": 1, "q": "Setelah selesai berolahraga sebaiknya kita melakukan ...", "o": ["Pendinginan", "Lari cepat", "Lompat tinggi", "Makan es batu"], "e": "Pendinginan membantu menurunkan detak jantung secara bertahap."},
+    {"l": 1, "q": "Induk organisasi sepak bola di Indonesia adalah ...", "o": ["PSSI", "PBSI", "PBVSI", "PERBASI"], "e": "PSSI adalah Persatuan Sepak Bola Seluruh Indonesia."},
+    {"l": 1, "q": "Push-up terutama melatih kekuatan otot ...", "o": ["Lengan dan dada", "Kaki dan betis", "Leher", "Jari kaki"], "e": "Push-up melatih otot lengan, bahu, dan dada."},
+    {"l": 1, "q": "Sit-up adalah latihan untuk menguatkan otot ...", "o": ["Perut", "Punggung bawah", "Betis", "Lengan bawah"], "e": "Sit-up berfokus pada penguatan otot perut."},
+    {"l": 2, "q": "Induk organisasi bulu tangkis di Indonesia adalah ...", "o": ["PBSI", "PSSI", "PASI", "PRSI"], "e": "PBSI adalah Persatuan Bulu Tangkis Seluruh Indonesia."},
+    {"l": 2, "q": "Pemain bola voli yang bertugas khusus bertahan dan memakai seragam berbeda disebut ...", "o": ["Libero", "Tosser", "Smasher", "Server"], "e": "Libero adalah pemain bertahan spesialis dalam bola voli."},
+    {"l": 2, "q": "Operan bola basket dengan cara memantulkannya ke lantai disebut ...", "o": ["Bounce pass", "Chest pass", "Overhead pass", "Baseball pass"], "e": "Bounce pass adalah umpan pantul ke lantai menuju rekan setim."},
+    {"l": 2, "q": "Gaya renang yang gerakannya menyerupai katak adalah gaya ...", "o": ["Dada", "Bebas", "Punggung", "Kupu-kupu"], "e": "Gaya dada sering disebut gaya katak karena gerakan kaki dan tangannya."},
+    {"l": 2, "q": "Tendangan sudut dalam sepak bola diberikan apabila bola keluar melewati garis gawang setelah menyentuh ...", "o": ["Pemain bertahan", "Penyerang", "Wasit", "Tiang gawang"], "e": "Jika bola terakhir disentuh tim bertahan, lawan mendapat tendangan sudut."},
+    {"l": 2, "q": "Gerakan berguling ke depan di atas matras disebut ...", "o": ["Forward roll", "Backward roll", "Cartwheel", "Handstand"], "e": "Forward roll adalah gerakan guling depan dalam senam lantai."},
+    {"l": 2, "q": "Jarak lari maraton resmi adalah sekitar ...", "o": ["42,195 km", "10 km", "21 km", "5 km"], "e": "Maraton penuh memiliki jarak standar 42,195 kilometer."},
+    {"l": 2, "q": "Alat yang dioper antar pelari dalam lomba lari estafet adalah ...", "o": ["Tongkat estafet", "Bola kecil", "Bendera", "Simpai"], "e": "Pelari estafet memindahkan tongkat estafet di zona pergantian."},
+    {"l": 2, "q": "Pukulan pelan dalam bulu tangkis yang jatuh tipis di dekat net disebut ...", "o": ["Dropshot", "Smash", "Drive", "Clear"], "e": "Dropshot mengarahkan kok jatuh dekat net lawan."},
+    {"l": 2, "q": "Latihan berdiri dengan satu kaki selama 30 detik melatih ...", "o": ["Keseimbangan", "Kecepatan", "Daya ledak", "Kelincahan"], "e": "Berdiri satu kaki melatih keseimbangan statis tubuh."},
+    {"l": 3, "q": "Peraturan waktu maksimal penguasaan bola di area bersyarat lawan dalam basket adalah ...", "o": ["3 detik", "5 detik", "8 detik", "24 detik"], "e": "Pemain penyerang tidak boleh berada di paint area lawan lebih dari 3 detik."},
+    {"l": 3, "q": "Waktu maksimal sebuah tim basket untuk melakukan tembakan ke ring adalah ...", "o": ["24 detik", "14 detik", "30 detik", "10 detik"], "e": "Shot clock dalam permainan bola basket adalah 24 detik."},
+    {"l": 3, "q": "Posisi offside dalam sepak bola tidak berlaku apabila pemain menerima bola langsung dari ...", "o": ["Lemparan ke dalam", "Umpan terobosan", "Tendangan bebas tidak langsung", "Pantulan kiper"], "e": "Tidak ada pelanggaran offside dari lemparan ke dalam, tendangan gawang, dan tendangan sudut."},
+    {"l": 3, "q": "Jika skor bulu tangkis imbang 20–20, pertandingan dilanjutkan hingga selisih 2 poin dengan batas maksimal angka ...", "o": ["30", "25", "28", "35"], "e": "Pada skor 29–29, pemain yang mencapai angka 30 lebih dulu memenangkan gim."},
+    {"l": 3, "q": "Nomor lompat atletik yang menggunakan galah lentur untuk melewati mistar disebut ...", "o": ["Lompat galah", "Lompat tinggi", "Lompat jauh", "Lompat jangkit"], "e": "Lompat galah memakai galah panjang untuk melampaui mistar tinggi."},
+    {"l": 3, "q": "Kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan disebut ...", "o": ["Kelincahan (agility)", "Kekuatan", "Kelentukan", "Daya tahan"], "e": "Kelincahan adalah kemampuan mengubah posisi dan arah tubuh secara cepat."},
+    {"l": 3, "q": "Vitamin yang membantu penyerapan kalsium untuk kesehatan tulang adalah ...", "o": ["Vitamin D", "Vitamin C", "Vitamin B1", "Vitamin K"], "e": "Vitamin D berperan penting menjaga kekuatan tulang bersama kalsium."},
+    {"l": 3, "q": "Dalam permainan bola voli, rotasi posisi pemain dilakukan searah ...", "o": ["Jarum jam", "Berlawanan jarum jam", "Bebas", "Zig-zag"], "e": "Tim yang merebut hak servis melakukan rotasi satu posisi searah jarum jam."},
+    {"l": 3, "q": "Induk organisasi atletik internasional dikenal dengan nama ...", "o": ["World Athletics", "FIFA", "FIBA", "BWF"], "e": "World Athletics (dahulu IAAF) adalah badan pengatur atletik dunia."},
+    {"l": 3, "q": "Denyut nadi istirahat normal pada anak usia sekolah berkisar antara ...", "o": ["70–100 kali per menit", "20–40 kali per menit", "140–180 kali per menit", "10–15 kali per menit"], "e": "Denyut nadi normal anak saat istirahat sekitar 70–100 denyut per menit."}
 ]
 
 # ==============================================================================
@@ -275,8 +341,28 @@ class SnakeLadderBackend:
         """Kocok dadu menghasilkan nilai 1 s.d 6."""
         return random.randint(1, 6)
 
+    def _pick_from_bank(self, bank, level, used_list):
+        """Memilih soal dari bank soal statis sesuai level adaptif tanpa pengulangan."""
+        exact_pool = [x for x in bank if x["l"] == level and x["q"] not in used_list]
+        if exact_pool:
+            chosen = random.choice(exact_pool)
+        else:
+            pool = [x for x in bank if x["l"] <= level and x["q"] not in used_list]
+            if not pool:
+                pool = [x for x in bank if x["q"] not in used_list]
+            if not pool:
+                pool = [x for x in bank if x["l"] <= level] or bank
+            chosen = random.choice(pool)
+        opts = list(chosen["o"])
+        return {
+            "q": chosen["q"],
+            "o": opts,
+            "e": chosen["e"],
+            "ans": opts[0]
+        }
+
     def generate_question(self, category, level, used_list=None):
-        """Menghasilkan soal Matematika atau Kronologi Sejarah Indonesia sesuai kategori & level tanpa pengulangan."""
+        """Menghasilkan soal Matematika, Penjas Orkes, atau Kronologi Sejarah Indonesia sesuai kategori & level."""
         if used_list is None:
             used_list = []
 
@@ -301,25 +387,9 @@ class SnakeLadderBackend:
                 "e": q_res["e"],
                 "ans": q_res["a"]
             }
-        else:
-            # Kategori Kronologi Sejarah Indonesia: utamakan soal sesuai level adaptif saat ini
-            exact_pool = [x for x in SEJ_DATA if x["l"] == level and x["q"] not in used_list]
-            if exact_pool:
-                chosen = random.choice(exact_pool)
-            else:
-                pool = [x for x in SEJ_DATA if x["l"] <= level and x["q"] not in used_list]
-                if not pool:
-                    pool = [x for x in SEJ_DATA if x["q"] not in used_list]
-                if not pool:
-                    pool = [x for x in SEJ_DATA if x["l"] <= level] or SEJ_DATA
-                chosen = random.choice(pool)
-            opts = list(chosen["o"])
-            return {
-                "q": chosen["q"],
-                "o": opts,
-                "e": chosen["e"],
-                "ans": opts[0]
-            }
+
+        bank = PJ_DATA if category == "pj" else SEJ_DATA
+        return self._pick_from_bank(bank, level, used_list)
 
     def compute_movement(self, current_pos, dice_val):
         """Menghitung perpindahan pion, tangga, ular, dan aturan kotak 100."""
@@ -1023,6 +1093,7 @@ body.custom-bg .side-banner {
     <h3>Pilih kategori soal</h3>
     <div class="row">
       <button id="c-mat" class="cat" onclick="setCat('mat')">🧮<b>MATEMATIKA</b><small>Hitungan, pecahan, bangun datar dan ruang, soal cerita</small></button>
+      <button id="c-pj" class="cat" onclick="setCat('pj')">⚽<b>PENJAS ORKES</b><small>Sepak bola, voli, basket, bulu tangkis, atletik, kebugaran, kesehatan, peraturan</small></button>
       <button id="c-sej" class="cat" onclick="setCat('sej')">🏛️<b>SEJARAH</b><small>Kronologi Sejarah Indonesia: urutan era kerajaan, penjajahan, pergerakan nasional, kemerdekaan, hingga reformasi</small></button>
     </div>
     <h3>Tingkat kesulitan</h3>
@@ -1257,7 +1328,7 @@ async function initPythonBridge() {
   }
   if (d) {
     if (d.cfg) cfg = Object.assign(cfg, d.cfg);
-    if (cfg.cat && cfg.cat !== 'mat' && cfg.cat !== 'sej') cfg.cat = '';
+    if (cfg.cat && cfg.cat !== 'mat' && cfg.cat !== 'pj' && cfg.cat !== 'sej') cfg.cat = '';
     if (d.snd !== undefined) snd = d.snd;
     if (d.mus !== undefined) mus = d.mus;
     if (d.customBg) {
@@ -1266,7 +1337,7 @@ async function initPythonBridge() {
     }
     if (d.S && !d.S.over) {
       S = d.S;
-      if (S.cat !== 'mat' && S.cat !== 'sej') S.cat = 'sej';
+      if (S.cat !== 'mat' && S.cat !== 'pj' && S.cat !== 'sej') S.cat = 'sej';
       $('#resume').hidden = false;
     }
     icons();
@@ -1334,7 +1405,7 @@ function goSetup(){show('setup');drawSetup()}
 function drawSetup(){
   $('#cnt').innerHTML=[2,3,4,5].map(n=>`<button class="btn ${n===cfg.n?'p':'w'}" onclick="cfg.n=${n};drawSetup()">${n} pemain</button>`).join('');
   $('#prows').innerHTML=Array.from({length:cfg.n},(_,i)=>`<div class="prow"><button class="avb" style="border-color:${COL[i]}" title="Ganti avatar" onclick="cyc(${i})">${AV[cfg.av[i]]}</button><input maxlength="12" placeholder="Pemain ${i+1}" value="${esc(cfg.names[i]||'')}" oninput="cfg.names[${i}]=this.value"></div>`).join('');
-  $('#c-mat').classList.toggle('sel',cfg.cat==='mat');$('#c-sej').classList.toggle('sel',cfg.cat==='sej');
+  $('#c-mat').classList.toggle('sel',cfg.cat==='mat');$('#c-pj').classList.toggle('sel',cfg.cat==='pj');$('#c-sej').classList.toggle('sel',cfg.cat==='sej');
   $('#lvl').innerHTML=LV.map((t,i)=>`<button class="btn ${cfg.lvl===i+1?'g':'w'}" onclick="cfg.lvl=${i+1};drawSetup()">${t}</button>`).join('');
 }
 function cyc(i){let a=cfg.av[i];do{a=(a+1)%AV.length}while(cfg.av.slice(0,cfg.n).includes(a));cfg.av[i]=a;drawSetup()}
@@ -1385,7 +1456,8 @@ function render(){
   const p=cur();
   $('#status').innerHTML=`Giliran: <b style="color:${p.c}">${p.a} ${esc(p.n)}</b><br>${S.paused?'Permainan dijeda':busy?'Sedang bermain...':'Tekan LEMPAR DADU!'}`;
   $('#plist2').innerHTML=S.pl.map((q,i)=>`<div class="pr ${i===S.t?'act':''}"><i style="background:${q.c}"></i><span class="av">${q.a}</span><div><b>${esc(q.n)}</b><small>Kotak ${q.p}</small></div><em>✔${q.ok} ✖${q.no}</em></div>`).join('');
-  $('#cinfo').textContent=(S.cat==='mat'?'Matematika':'Sejarah')+' • '+LV[adaptiveLvl(p)-1];
+  const catNames={mat:'Matematika',pj:'Penjas Orkes',sej:'Sejarah'};
+  $('#cinfo').textContent=(catNames[S.cat]||'Sejarah')+' • '+LV[adaptiveLvl(p)-1];
   $('#roll').disabled=!!busy||!!S.paused;place()
 }
 function nextTurn(){S.t=(S.t+1)%S.pl.length;busy=0;save();render()}
@@ -1443,6 +1515,7 @@ const MG={
 };
 function MQ(lvl){const keys=Object.keys(MG),k=keys[R(0,keys.length-1)],r=MG[k](lvl),w=(r.w||wr(r.a)).map(String);return{q:r.q,o:[String(r.a),...w],e:r.e}}
 const SEJ=__SEJ_DATA__;
+const PJ=__PJ_DATA__;
 
 async function makeQ(){
   const p=cur();
@@ -1462,10 +1535,11 @@ async function makeQ(){
   let q,i=0;
   if(S.cat==='mat'){do{q=MQ(lvl)}while(S.used.includes(q.q)&&++i<100)}
   else{
-    let fr=SEJ.filter(x=>x.l===lvl&&!S.used.includes(x.q));
-    if(!fr.length)fr=SEJ.filter(x=>x.l<=lvl&&!S.used.includes(x.q));
-    if(!fr.length)fr=SEJ.filter(x=>!S.used.includes(x.q));
-    if(!fr.length){S.used=[];fr=SEJ.filter(x=>x.l<=lvl)}
+    const bank=S.cat==='pj'?PJ:SEJ;
+    let fr=bank.filter(x=>x.l===lvl&&!S.used.includes(x.q));
+    if(!fr.length)fr=bank.filter(x=>x.l<=lvl&&!S.used.includes(x.q));
+    if(!fr.length)fr=bank.filter(x=>!S.used.includes(x.q));
+    if(!fr.length){S.used=[];fr=bank.filter(x=>x.l<=lvl)}
     const picked=fr[R(0,fr.length-1)];
     q={q:picked.q,o:picked.o.slice(),e:picked.e};
   }
@@ -1612,6 +1686,7 @@ const ABOUT_APP={
     ['👥','Pengaturan Pemain','Pilih 2–5 pemain, avatar, kategori soal, dan tingkat kesulitan.'],
     ['🎲','Papan Permainan','Papan ular tangga 100 kotak dengan dadu dan pion animatif.'],
     ['🧮','Soal Matematika','Hitungan, pecahan, bangun datar dan ruang, serta soal cerita.'],
+    ['⚽','Soal Penjas Orkes','Sepak bola, voli, basket, bulu tangkis, atletik, kebugaran, dan kesehatan.'],
     ['🏛️','Materi Sejarah','Kronologi Sejarah Indonesia dari masa kerajaan hingga era reformasi.'],
     ['📜','Riwayat dan Statistik','Catatan jawaban benar dan salah tiap pemain.']
   ]
@@ -1629,7 +1704,7 @@ function tentang(){
 
 </script>
 </body>
-</html>""".replace("__SEJ_DATA__", json.dumps(SEJ_DATA, ensure_ascii=False))
+</html>""".replace("__SEJ_DATA__", json.dumps(SEJ_DATA, ensure_ascii=False)).replace("__PJ_DATA__", json.dumps(PJ_DATA, ensure_ascii=False))
 
 
 # ==============================================================================
